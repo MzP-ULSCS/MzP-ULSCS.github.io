@@ -343,7 +343,7 @@
             container.innerHTML = ''; // Clear previous results
             currentGeneratedNames = []; // Reset copy buffer
 
-            for (let i = 0; i < 5; i++) {
+            for (let i = 0; i < 1; i++) {
                 const first = getRandomItem(firstNames);
                 const prefix = getRandomItem(sirPrefixes);
                 const suffix = getRandomItem(sirSuffixes);
